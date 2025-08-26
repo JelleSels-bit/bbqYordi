@@ -1,8 +1,16 @@
 import React from 'react'
+import Navbar from "../navbar"
 
-const FormulePage = () => {
+
+
+export default function formules() {
     return (
-        <div>ezaeazeaze</div>
-    )
+        <div>
+            <Navbar />
+            <h1>Formules Page</h1>
+        </div>
+
+
+
+    );
 }
-export default FormulePage()
